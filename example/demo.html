@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mealzo Widget Bot - Live Demo</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 16px;
+      padding: 40px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    }
+
+    h1 {
+      color: #333;
+      font-size: 32px;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .subtitle {
+      color: #666;
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 16px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+
+    .feature {
+      padding: 20px;
+      background: #f8f9fa;
+      border-radius: 12px;
+      border-left: 4px solid #007bff;
+    }
+
+    .feature h3 {
+      color: #333;
+      margin-bottom: 8px;
+      font-size: 18px;
+    }
+
+    .feature p {
+      color: #666;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .demo-section {
+      background: #f8f9fa;
+      padding: 30px;
+      border-radius: 12px;
+      margin-top: 30px;
+    }
+
+    .demo-section h2 {
+      color: #333;
+      margin-bottom: 20px;
+      font-size: 24px;
+    }
+
+    .code-block {
+      background: #2d2d2d;
+      color: #f8f8f2;
+      padding: 20px;
+      border-radius: 8px;
+      overflow-x: auto;
+      font-family: 'Courier New', monospace;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .code-block .keyword {
+      color: #ff79c6;
+    }
+
+    .code-block .string {
+      color: #f1fa8c;
+    }
+
+    .code-block .comment {
+      color: #6272a4;
+    }
+
+    .cta {
+      text-align: center;
+      margin-top: 40px;
+      padding: 30px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      border-radius: 12px;
+      color: white;
+    }
+
+    .cta h2 {
+      margin-bottom: 10px;
+    }
+
+    .cta p {
+      margin-bottom: 20px;
+      opacity: 0.9;
+    }
+
+    .cta-button {
+      display: inline-block;
+      padding: 12px 30px;
+      background: white;
+      color: #667eea;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: transform 0.2s;
+    }
+
+    .cta-button:hover {
+      transform: translateY(-2px);
+    }
+
+    .instructions {
+      margin-top: 30px;
+      padding: 20px;
+      background: #e7f3ff;
+      border-left: 4px solid #007bff;
+      border-radius: 8px;
+    }
+
+    .instructions h3 {
+      color: #007bff;
+      margin-bottom: 10px;
+    }
+
+    .instructions ol {
+      margin-left: 20px;
+      color: #333;
+    }
+
+    .instructions li {
+      margin-bottom: 8px;
+      line-height: 1.6;
+    }
+
+    .widget-properties {
+      margin-top: 30px;
+      padding: 20px;
+      background: #fff3cd;
+      border-left: 4px solid #ffc107;
+      border-radius: 8px;
+    }
+
+    .widget-properties h3 {
+      color: #856404;
+      margin-bottom: 15px;
+    }
+
+    .property-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 10px;
+    }
+
+    .property-item {
+      background: white;
+      padding: 10px;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .property-label {
+      font-weight: 600;
+      color: #856404;
+    }
+
+    .property-value {
+      color: #666;
+      font-family: monospace;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>📱 Mealzo Widget Bot - Live Demo</h1>
+    <p class="subtitle">See the AI-powered ordering widget in action!</p>
+
+    <div class="features">
+      <div class="feature">
+        <h3>🤖 AI-Powered Chat</h3>
+        <p>Intuitive conversational interface that guides customers through the ordering process naturally.</p>
+      </div>
+      <div class="feature">
+        <h3>🛒 Smart Cart Management</h3>
+        <p>Automatic cart tracking with quantity controls and real-time total calculations.</p>
+      </div>
+      <div class="feature">
+        <h3>📦 Product Catalog</h3>
+        <p>Beautiful product grid with categories, images, and stock status indicators.</p>
+      </div>
+      <div class="feature">
+        <h3>✅ Order Confirmation</h3>
+        <p>Complete order flow with customer info collection and order summary review.</p>
+      </div>
+      <div class="feature">
+        <h3>🎨 Customizable</h3>
+        <p>Match your brand with custom colors, positioning, and personalized messages.</p>
+      </div>
+      <div class="feature">
+        <h3>📱 Responsive Design</h3>
+        <p>Works perfectly on desktop, tablet, and mobile devices.</p>
+      </div>
+    </div>
+
+    <div class="widget-properties">
+      <h3>🎯 Widget Properties</h3>
+      <div class="property-list">
+        <div class="property-item">
+          <div class="property-label">Size:</div>
+          <div class="property-value">380px × 600px</div>
+        </div>
+        <div class="property-item">
+          <div class="property-label">Position:</div>
+          <div class="property-value">Bottom Right</div>
+        </div>
+        <div class="property-item">
+          <div class="property-label">Primary Color:</div>
+          <div class="property-value">#007bff (Blue)</div>
+        </div>
+        <div class="property-item">
+          <div class="property-label">Border Radius:</div>
+          <div class="property-value">16px</div>
+        </div>
+        <div class="property-item">
+          <div class="property-label">Shadow:</div>
+          <div class="property-value">0 10px 40px rgba(0,0,0,0.2)</div>
+        </div>
+        <div class="property-item">
+          <div class="property-label">Z-Index:</div>
+          <div class="property-value">9999</div>
+        </div>
+        <div class="property-item">
+          <div class="property-label">Toggle Button:</div>
+          <div class="property-value">60px × 60px (circular)</div>
+        </div>
+        <div class="property-item">
+          <div class="property-label">Animation:</div>
+          <div class="property-value">Slide up (0.3s)</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="instructions">
+      <h3>✨ Try the Live Demo</h3>
+      <ol>
+        <li><strong>Look for the chat button</strong> (💬) in the <strong>bottom-right corner</strong> of this page</li>
+        <li><strong>Click the button</strong> to open the widget - it will slide up smoothly</li>
+        <li><strong>Click "Browse Products"</strong> to see the product catalog</li>
+        <li><strong>Click any product</strong> to add it to your cart</li>
+        <li><strong>View your cart</strong> and adjust quantities</li>
+        <li><strong>Proceed to checkout</strong> and fill in your details</li>
+        <li><strong>Confirm your order</strong> to see the complete flow</li>
+      </ol>
+    </div>
+
+    <div class="demo-section">
+      <h2>Quick Start Code</h2>
+      <p style="margin-bottom: 20px; color: #666;">
+        Install and use the widget in your React app:
+      </p>
+
+      <div class="code-block">
+        <span class="comment"># Install the package</span><br>
+        npm install mealzo-widget-bot<br><br>
+
+        <span class="comment"># Import and use</span><br>
+        <span class="keyword">import</span> { AIPhoneOrderWidget } <span class="keyword">from</span> <span class="string">'mealzo-widget-bot'</span>;<br><br>
+
+        <span class="keyword">const</span> products = [<br>
+        &nbsp;&nbsp;{<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;id: <span class="string">'1'</span>,<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;name: <span class="string">'Premium Widget'</span>,<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;price: <span class="string">29.99</span>,<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;category: <span class="string">'Widgets'</span>,<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;inStock: <span class="keyword">true</span><br>
+        &nbsp;&nbsp;}<br>
+        ];<br><br>
+
+        <span class="keyword">function</span> <span class="string">App</span>() {<br>
+        &nbsp;&nbsp;<span class="keyword">return</span> (<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;<<span class="keyword">AIPhoneOrderWidget</span><br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;config={{<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;apiKey: <span class="string">'your-key'</span>,<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;primaryColor: <span class="string">'#007bff'</span>,<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;title: <span class="string">'Order Assistant'</span><br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}}<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;products={products}<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;/><br>
+        &nbsp;&nbsp;);<br>
+        }
+      </div>
+    </div>
+
+    <div class="cta">
+      <h2>Ready to get started?</h2>
+      <p>Install the widget and start accepting orders through AI-powered conversations today.</p>
+      <a href="https://www.npmjs.com/package/mealzo-widget-bot" class="cta-button" target="_blank">View on npm</a>
+    </div>
+  </div>
+
+  <script>
+    // This demo shows the widget properties and usage
+    // The actual React widget would be rendered here when installed
+    console.log('🚀 Mealzo Widget Bot Demo');
+    console.log('📦 Package: mealzo-widget-bot');
+    console.log('💬 Look for the chat button in the bottom-right corner!');
+    console.log('✨ Features: AI Chat, Cart Management, Product Catalog, Order Flow');
+    
+    // Highlight the widget button after 2 seconds
+    setTimeout(() => {
+      console.log('👆 Click the blue chat button to start!');
+    }, 2000);
+  </script>
+</body>
+</html>

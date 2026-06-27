@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Phone Order Widget - Demo</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 16px;
+      padding: 40px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    }
+
+    h1 {
+      color: #333;
+      font-size: 32px;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .subtitle {
+      color: #666;
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 16px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-bottom: 40px;
+    }
+
+    .feature {
+      padding: 20px;
+      background: #f8f9fa;
+      border-radius: 12px;
+      border-left: 4px solid #007bff;
+    }
+
+    .feature h3 {
+      color: #333;
+      margin-bottom: 8px;
+      font-size: 18px;
+    }
+
+    .feature p {
+      color: #666;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .demo-section {
+      background: #f8f9fa;
+      padding: 30px;
+      border-radius: 12px;
+      margin-top: 30px;
+    }
+
+    .demo-section h2 {
+      color: #333;
+      margin-bottom: 20px;
+      font-size: 24px;
+    }
+
+    .code-block {
+      background: #2d2d2d;
+      color: #f8f8f2;
+      padding: 20px;
+      border-radius: 8px;
+      overflow-x: auto;
+      font-family: 'Courier New', monospace;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    .code-block .keyword {
+      color: #ff79c6;
+    }
+
+    .code-block .string {
+      color: #f1fa8c;
+    }
+
+    .code-block .comment {
+      color: #6272a4;
+    }
+
+    .cta {
+      text-align: center;
+      margin-top: 40px;
+      padding: 30px;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      border-radius: 12px;
+      color: white;
+    }
+
+    .cta h2 {
+      margin-bottom: 10px;
+    }
+
+    .cta p {
+      margin-bottom: 20px;
+      opacity: 0.9;
+    }
+
+    .cta-button {
+      display: inline-block;
+      padding: 12px 30px;
+      background: white;
+      color: #667eea;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: transform 0.2s;
+    }
+
+    .cta-button:hover {
+      transform: translateY(-2px);
+    }
+
+    .instructions {
+      margin-top: 30px;
+      padding: 20px;
+      background: #e7f3ff;
+      border-left: 4px solid #007bff;
+      border-radius: 8px;
+    }
+
+    .instructions h3 {
+      color: #007bff;
+      margin-bottom: 10px;
+    }
+
+    .instructions ol {
+      margin-left: 20px;
+      color: #333;
+    }
+
+    .instructions li {
+      margin-bottom: 8px;
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>📱 AI Phone Order Widget</h1>
+    <p class="subtitle">A powerful React widget for AI-powered phone ordering on your website</p>
+
+    <div class="features">
+      <div class="feature">
+        <h3>🤖 AI-Powered Chat</h3>
+        <p>Intuitive conversational interface that guides customers through the ordering process naturally.</p>
+      </div>
+      <div class="feature">
+        <h3>🛒 Smart Cart Management</h3>
+        <p>Automatic cart tracking with quantity controls and real-time total calculations.</p>
+      </div>
+      <div class="feature">
+        <h3>📦 Product Catalog</h3>
+        <p>Beautiful product grid with categories, images, and stock status indicators.</p>
+      </div>
+      <div class="feature">
+        <h3>✅ Order Confirmation</h3>
+        <p>Complete order flow with customer info collection and order summary review.</p>
+      </div>
+      <div class="feature">
+        <h3>🎨 Customizable</h3>
+        <p>Match your brand with custom colors, positioning, and personalized messages.</p>
+      </div>
+      <div class="feature">
+        <h3>📱 Responsive Design</h3>
+        <p>Works perfectly on desktop, tablet, and mobile devices.</p>
+      </div>
+    </div>
+
+    <div class="demo-section">
+      <h2>Quick Start</h2>
+      <p style="margin-bottom: 20px; color: #666;">
+        Install the widget and add it to your React application in minutes:
+      </p>
+
+      <div class="code-block">
+        <span class="comment"># Install the package</span><br>
+        npm install ai-phone-order-widget<br><br>
+
+        <span class="comment"># Import and use in your app</span><br>
+        <span class="keyword">import</span> { AIPhoneOrderWidget } <span class="keyword">from</span> <span class="string">'ai-phone-order-widget'</span>;<br><br>
+
+        <span class="keyword">const</span> products = [<br>
+        &nbsp;&nbsp;{<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;id: <span class="string">'1'</span>,<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;name: <span class="string">'Premium Widget'</span>,<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;price: 29.99,<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;category: <span class="string">'Widgets'</span>,<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;inStock: <span class="keyword">true</span><br>
+        &nbsp;&nbsp;}<br>
+        ];<br><br>
+
+        <span class="keyword">function</span> <span class="string">App</span>() {<br>
+        &nbsp;&nbsp;<span class="keyword">return</span> (<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;<<span class="keyword">div</span>><br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<<span class="keyword">h1</span>>My Store</<span class="keyword">h1</span>><br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<<span class="keyword">AIPhoneOrderWidget</span><br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;config={{<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;apiKey: <span class="string">'your-api-key'</span>,<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;primaryColor: <span class="string">'#007bff'</span>,<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;title: <span class="string">'Order Assistant'</span><br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}}<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;products={products}<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;onOrderSubmit={handleOrder}<br>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/><br>
+        &nbsp;&nbsp;&nbsp;&nbsp;</<span class="keyword">div</span>><br>
+        &nbsp;&nbsp;);<br>
+        }
+      </div>
+    </div>
+
+    <div class="instructions">
+      <h3>Try the Demo</h3>
+      <ol>
+        <li>Click the chat button (💬) in the bottom-right corner of this page</li>
+        <li>Select "Browse Products" to see the product catalog</li>
+        <li>Click on any product to add it to your cart</li>
+        <li>View your cart and proceed to checkout</li>
+        <li>Fill in your contact information and confirm your order</li>
+      </ol>
+    </div>
+
+    <div class="cta">
+      <h2>Ready to get started?</h2>
+      <p>Install the widget and start accepting orders through AI-powered conversations today.</p>
+      <a href="#installation" class="cta-button">View Documentation</a>
+    </div>
+  </div>
+
+  <script>
+    // This is a demo page showing how the widget would look
+    // The actual widget would be rendered here when installed
+    console.log('AI Phone Order Widget Demo');
+    console.log('Click the chat button to see the widget in action!');
+  </script>
+</body>
+</html>
